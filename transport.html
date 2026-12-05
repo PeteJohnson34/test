@@ -19,7 +19,7 @@
   <script defer src="js/master.js"></script>
 
   <!-- External CSS -->
-  <link rel="stylesheet" href="css/cream.css">
+  <link rel="stylesheet" href="css/test.css">
   <link rel="icon" href="images/tardis.png" type="image/png" />
 </head>
 
@@ -27,7 +27,7 @@
   <!--Navigation bar-->
   <div id="nav-placeholder"></div>
   <script>
-    fetch('navbar.html')
+    fetch('navbar-index.html')
       .then(response => response.text())
       .then(data => {
         document.getElementById('nav-placeholder').innerHTML = data;
