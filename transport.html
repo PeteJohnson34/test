@@ -91,7 +91,7 @@
           </div>
           <div class="carousel-inner">
             <div class="carousel-item active">
-             <div class="trans-caption">1</div>
+             <div class="trans-caption" data-textfile="more/trans/1.txt"> </div>
               <img
                 src="images/trans/1.jpg"
                 class="d-block w-100"
@@ -101,7 +101,7 @@
             </div>
 
             <div class="carousel-item">
-               <div class="trans-caption"> 2 </div>
+                <div class="trans-caption" data-textfile="more/trans/2.txt"></div>
               <img
                 src="images/trans/2.jpg"
                 class="d-block w-100"
@@ -111,7 +111,7 @@
             </div>
 
             <div class="carousel-item">
-               <div class="trans-caption"> 3 </div>
+                <div class="trans-caption" data-textfile="more/trans/3.txt"></div>
               <img
                 src="images/trans/3.jpg"
                 class="d-block w-100"
@@ -121,7 +121,7 @@
             </div>
 
             <div class="carousel-item">
-               <div class="trans-caption">4</div>
+                <div class="trans-caption" data-textfile="more/trans/4.txt"></div>
               <img
                 src="images/trans/4.jpg"
                 class="d-block w-100"
@@ -131,7 +131,7 @@
             </div>
 
             <div class="carousel-item">
-               <div class="trans-caption">5</div>
+                <div class="trans-caption" data-textfile="more/trans/5.txt"></div>
               <img
                 src="images/trans/5.jpg"
                 class="d-block w-100"
@@ -141,7 +141,7 @@
             </div>
 
             <div class="carousel-item">
-                    <div class="trans-caption">6</div>
+                    <div class="trans-caption" data-textfile="more/trans/6.txt"></div>
               <img
                 src="images/trans/6.jpg"
                 class="d-block w-100"
@@ -173,4 +173,20 @@
     
     </div>
   </div>
+
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll(".trans-caption[data-textfile]").forEach(caption => {
+        fetch(caption.dataset.textfile)
+            .then(response => response.text())
+            .then(text => {
+                caption.textContent = text;
+            })
+            .catch(() => {
+                caption.textContent = "";
+            });
+    });
+});
+</script>
+
   </body>
