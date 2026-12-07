@@ -764,7 +764,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // =========================
   //Slide show get text from text file 
-  // and insert into caption - start
+  // and insert into caption & alt - start
   // =========================
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -775,6 +775,10 @@ document.addEventListener("DOMContentLoaded", () => {
         .then((response) => response.text())
         .then((text) => {
           caption.textContent = text;
+          const image = caption.closest(".carousel-item").querySelector("img");
+          if (image) {
+            image.alt = text.trim();
+          }
         })
         .catch(() => {
           caption.textContent = "";
@@ -784,5 +788,5 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // =========================
   //Slide show get text from text file
-  //  and insert into caption - end
+  //  and insert into caption & alt - end
   // =========================
