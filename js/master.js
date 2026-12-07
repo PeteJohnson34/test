@@ -769,7 +769,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 document.addEventListener("DOMContentLoaded", () => {
   document
-    .querySelectorAll(".trans-caption[data-textfile]")
+    .querySelectorAll(".slide-caption[data-textfile]")
     .forEach((caption) => {
       fetch(caption.dataset.textfile)
         .then((response) => response.text())

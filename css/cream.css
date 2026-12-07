@@ -902,16 +902,7 @@ figcaption {
     height: 100%;
     object-fit: contain;
 }
-/*--Carousel setting original --*/
-.carousel-item img {
-    max-height: 600px;
-    max-width: 100%;
-    width: auto;
-    height: auto;
-    margin: 0 auto;
-    display: block;
-    /*--Carousel setting original END --*/
-}
+
 /*--Carousel setting END --*/
 
 @media (prefers-reduced-motion: reduce) {
@@ -923,15 +914,20 @@ figcaption {
   }
 }
 
-.trans-caption {
+.slide-caption {
   font-size: 1.2rem;
   color: #000000;
   margin: 0.8rem 0 1rem;
   padding: 0.6rem 0.8rem;
   font-weight: 700;
-  letter-spacing: 0.06em;}
- /*-- text-transform: uppercase;
+  letter-spacing: 0.06em;
   background: linear-gradient(
     90deg,
     rgba(127, 22, 41, 0.08),
     rgba(181, 74, 58, 0.12)
+  );
+  border-left: 4px solid #5e1020; /*--Left border on caption box --*/
+  border-radius: 10px;
+  text-align: center;}
+ 
+ 
