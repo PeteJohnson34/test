@@ -19,6 +19,7 @@
   <script defer src="js/master.js"></script>
 
   <!-- External CSS -->
+   <link rel="stylesheet" href="css/master.css">
   <link rel="stylesheet" href="css/test.css">
   <link rel="icon" href="iimages/trans/1.jpgtardis.png" type="image/png" />
 </head>
@@ -174,19 +175,5 @@
     </div>
   </div>
 
-  <script>
-document.addEventListener("DOMContentLoaded", () => {
-    document.querySelectorAll(".trans-caption[data-textfile]").forEach(caption => {
-        fetch(caption.dataset.textfile)
-            .then(response => response.text())
-            .then(text => {
-                caption.textContent = text;
-            })
-            .catch(() => {
-                caption.textContent = "";
-            });
-    });
-});
-</script>
 
   </body>

@@ -761,3 +761,28 @@ document.addEventListener("DOMContentLoaded", function () {
   btnDown.addEventListener("pointerdown", () => startScroll(1)); // 2026-04-03
   document.addEventListener("pointerup", stopScroll); // 2026-04-03
 });
+
+  // =========================
+  //Slide show get text from text file 
+  // and insert into caption - start
+  // =========================
+
+document.addEventListener("DOMContentLoaded", () => {
+  document
+    .querySelectorAll(".trans-caption[data-textfile]")
+    .forEach((caption) => {
+      fetch(caption.dataset.textfile)
+        .then((response) => response.text())
+        .then((text) => {
+          caption.textContent = text;
+        })
+        .catch(() => {
+          caption.textContent = "";
+        });
+    });
+});
+
+  // =========================
+  //Slide show get text from text file
+  //  and insert into caption - end
+  // =========================
