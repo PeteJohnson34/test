@@ -891,6 +891,17 @@ figcaption {
   }
 }
 
+/*--Carousel setting START --*/
+.carousel-item img {
+    max-height: 600px;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+}
+/*--Carousel setting END --*/
+
 @media (prefers-reduced-motion: reduce) {
   .timeline-page *,
   .timeline-page *::before,
@@ -901,13 +912,13 @@ figcaption {
 }
 
 .trans-caption {
-  font-size: 0.92rem;
-  color: #7f1629;
+  font-size: 1.2rem;
+  color: #000000;
   margin: 0.8rem 0 1rem;
   padding: 0.6rem 0.8rem;
   font-weight: 700;
   letter-spacing: 0.06em;
-  text-transform: uppercase;
+ /*-- text-transform: uppercase;
   background: linear-gradient(
     90deg,
     rgba(127, 22, 41, 0.08),
