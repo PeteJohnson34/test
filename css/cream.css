@@ -902,6 +902,20 @@ figcaption {
     height: 100%;
     object-fit: contain;
 }
+
+.home-carousel .carousel-item {
+  height: auto;
+}
+
+.home-carousel .carousel-item img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 60vh;
+  margin: 0 auto;
+}
+
 .slide-caption {
   font-size: 1.2rem;
   color: #000000;
