@@ -902,18 +902,6 @@ figcaption {
     height: 100%;
     object-fit: contain;
 }
-
-/*--Carousel setting END --*/
-
-@media (prefers-reduced-motion: reduce) {
-  .timeline-page *,
-  .timeline-page *::before,
-  .timeline-page *::after {
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
-  }
-}
-
 .slide-caption {
   font-size: 1.2rem;
   color: #000000;
@@ -929,5 +917,18 @@ figcaption {
   border-left: 4px solid #5e1020; /*--Left border on caption box --*/
   border-radius: 10px;
   text-align: center;}
+
+/*--Carousel setting END --*/
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-page *,
+  .timeline-page *::before,
+  .timeline-page *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
  
  
