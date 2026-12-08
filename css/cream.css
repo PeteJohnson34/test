@@ -892,7 +892,7 @@ figcaption {
 }
 
 /*--Carousel setting START --*/
-
+/*--
 .carousel-item {
     height: 600px;
 }
@@ -902,18 +902,19 @@ figcaption {
     height: 100%;
     object-fit: contain;
 }
-
-.home-carousel .carousel-item {
-  height: auto;
+--*/
+ .carousel-item {
+  height: 600px;
 }
 
-.home-carousel .carousel-item img {
+ .carousel-item img {
   display: block;
   width: auto;
   max-width: 100%;
   height: auto;
   max-height: 60vh;
   margin: 0 auto;
+  object-fit: contain;
 }
 
 .slide-caption {
