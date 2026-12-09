@@ -922,6 +922,19 @@ figcaption {
   border-radius: 10px;
   text-align: center;}
 
+  .slidefooter {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    /* Optional styling */
+
+    color: bla;
+    padding: 10px 0;
+}
+
 /*--Carousel setting END --*/
 
 @media (prefers-reduced-motion: reduce) {

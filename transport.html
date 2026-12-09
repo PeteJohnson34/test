@@ -48,6 +48,8 @@
     </script>
 
     <!--End of Navigation bar-->
+
+
     <div class="container">
       <h1>
         <b>Transport<br /></b>
@@ -401,5 +403,13 @@
         </button>
       </div>
     </div>
+      <div id="slidefooter-placeholder"></div>
+    <script>
+      fetch("slidefooter.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("slidefooter-placeholder").innerHTML = data;
+        });
+    </script>
   </body>
 </html>
