@@ -901,7 +901,7 @@ figcaption {
   width: auto;
   max-width: 100%;
   height: auto;
-  max-height: 60vh;
+  max-height: 40vh; /*-- was 60vh, reduced to keep it above slidefooter --*/
   margin: 0 auto;
   object-fit: contain;
 }
@@ -931,7 +931,7 @@ figcaption {
 
     /* Optional styling */
 
-    color: bla;
+    color: black;
     padding: 10px 0;
 }
 

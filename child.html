@@ -231,7 +231,6 @@
             data-bs-slide-to="24"
             aria-label="Slide 25"
           ></button>
-
         </div>
         <div class="carousel-inner">
           <div class="carousel-item active">
@@ -340,7 +339,6 @@
             <div class="slide-caption" data-textfile="more/child/25.txt"></div>
             <img src="images/child/25.jpg" alt="childport image" />
           </div>
-
         </div>
 
         <button
@@ -363,5 +361,13 @@
         </button>
       </div>
     </div>
+    <div id="slidefooter-placeholder"></div>
+    <script>
+      fetch("slidefooter.html")
+        .then((response) => response.text())
+        .then((data) => {
+          document.getElementById("slidefooter-placeholder").innerHTML = data;
+        });
+    </script>
   </body>
 </html>
