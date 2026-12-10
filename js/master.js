@@ -616,7 +616,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
       try {
         // Fetch the entire timeline page
-        const response = await fetch(new URL("timeline.html", document.baseURI));
+        const response = await fetch(
+          new URL("timeline.html", document.baseURI),
+        );
         const htmlText = await response.text();
 
         // Parse the HTML into a DOM
@@ -762,10 +764,10 @@ document.addEventListener("DOMContentLoaded", function () {
   document.addEventListener("pointerup", stopScroll); // 2026-04-03
 });
 
-  // =========================
-  //Slide show get text from text file 
-  // and insert into caption - start
-  // =========================
+// =========================
+//Slide show get text from text file
+// and insert into caption - start
+// =========================
 
 document.addEventListener("DOMContentLoaded", () => {
   document
@@ -782,7 +784,27 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 });
 
-  // =========================
-  //Slide show get text from text file
-  //  and insert into caption - end
-  // =========================
+// =========================
+//Slide show get text from text file
+//  and insert into caption - end
+// =========================
+
+// =========================
+//Slide-footer resize to match image width - start (0.88)
+// =========================
+
+function resizeFooter() {
+  const img = document.querySelector(".carousel-item.active img");
+  const footer = document.querySelector(".slidefooter");
+
+  if (img && footer) {
+    footer.style.width = img.offsetWidth * 0.88 + "px";
+  }
+}
+
+window.addEventListener("load", resizeFooter);
+window.addEventListener("resize", resizeFooter);
+
+// =========================
+//Slide-footer resize to match image width  - end
+// =========================
