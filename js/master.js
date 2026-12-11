@@ -797,13 +797,35 @@ function resizeFooter() {
   const img = document.querySelector(".carousel-item.active img");
   const footer = document.querySelector(".slidefooter");
 
-  if (img && footer) {
+  if (!img || !footer) return;
+
+  if (!img.complete) {
+    img.addEventListener("load", resizeFooter, { once: true });
+    return;
+  }
+
+  if (img.offsetWidth > 0) {
     footer.style.width = img.offsetWidth * 0.88 + "px";
   }
 }
 
 window.addEventListener("load", resizeFooter);
 window.addEventListener("resize", resizeFooter);
+
+// The shared footer is fetched asynchronously, so load may fire before it exists.
+const slidefooterPlaceholder = document.getElementById("slidefooter-placeholder");
+if (slidefooterPlaceholder) {
+  const slidefooterObserver = new MutationObserver(() => {
+    if (slidefooterPlaceholder.querySelector(".slidefooter")) {
+      resizeFooter();
+      slidefooterObserver.disconnect();
+    }
+  });
+  slidefooterObserver.observe(slidefooterPlaceholder, {
+    childList: true,
+    subtree: true,
+  });
+}
 
 // =========================
 //Slide-footer resize to match image width  - end

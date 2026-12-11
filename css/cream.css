@@ -940,7 +940,8 @@ figcaption {
     justify-content: center;
     align-items: center;
     height: 60px;
-    width: 70%;
+    /* The outer footer is sized to the active image; don't scale it down again. */
+    width: 100%;
     margin: auto;
     background: rgba(255, 255, 255, 0.72);
     border: 4px solid #5e1020;
